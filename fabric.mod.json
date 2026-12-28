@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "lakiclient",
+  "version": "${version}",
+  "name": "LakiClient",
+  "description": "A purple animated client-side interface for Minecraft.",
+  "authors": ["LakiClient"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.lakiclient.LakiClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
